@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets
+.env
+.streamlit/secrets.toml
+
+# Build and OS noise
+build/
+dist/
+*.egg-info/
+.DS_Store
+Thumbs.db
+
+# Local artifacts
+talentscout.zip
+.streamlit/*.log
